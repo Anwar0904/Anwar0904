@@ -46,7 +46,7 @@ and optimization.
 
 ### [Facebook Automation Agent](https://github.com/Anwar0904/Facebook-automation-agent)
 
-An open-source AI content agent for short-form
+An open-source AI content agent for shorts
 video creation, human review and multi-platform
 publishing workflows.
 
